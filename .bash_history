@@ -44,3 +44,16 @@ git commit -m "Khodam Generator"
 git push -u origin main
 ssh
 https://github.com/rahmadikaaa/khodam_generator.git
+git init
+git remote add origin https://github.com/rahmadikaaa/khodam_generator.git
+git add .
+git commit -m "Khodam Generator"
+git push -u origin main
+git init git remote add origin https://github.com/rahmadikaaa/khodam_generator.git git add . git commit -m "khodam_generator" git push -u origin main
+git init
+git remote add origin https://github.com/rahmadikaaa/khodam_generator.git
+git push -u origin main
+git init
+git remote -v
+git branch
+git branch -M main
