@@ -1,0 +1,18 @@
+0 verbose cli /usr/local/nvm/versions/node/v22.19.0/bin/node /usr/local/nvm/versions/node/v22.19.0/bin/npm
+1 info using npm@11.5.2
+2 info using node@v22.19.0
+3 silly config load:file:/usr/local/nvm/versions/node/v22.19.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/rahmadika_putera/.npmrc
+5 silly config load:file:/usr/local/nvm/versions/node/v22.19.0/etc/npmrc
+6 verbose title npm config set prefix /home/rahmadika_putera/.npm-global
+7 verbose argv "config" "set" "prefix" "/home/rahmadika_putera/.npm-global"
+8 verbose logfile logs-max:10 dir:/home/rahmadika_putera/.npm/_logs/2025-09-08T16_31_45_224Z-
+9 verbose logfile /home/rahmadika_putera/.npm/_logs/2025-09-08T16_31_45_224Z-debug-0.log
+10 silly logfile done cleaning log files
+11 info config set "prefix" "/home/rahmadika_putera/.npm-global"
+12 verbose cwd /home/rahmadika_putera
+13 verbose os Linux 6.6.97+
+14 verbose node v22.19.0
+15 verbose npm  v11.5.2
+16 verbose exit 0
+17 info ok

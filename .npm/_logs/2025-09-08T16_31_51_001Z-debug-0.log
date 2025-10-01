@@ -1,0 +1,16 @@
+0 verbose cli /usr/local/nvm/versions/node/v22.19.0/bin/node /usr/local/nvm/versions/node/v22.19.0/bin/npm
+1 info using npm@11.5.2
+2 info using node@v22.19.0
+3 silly config load:file:/usr/local/nvm/versions/node/v22.19.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/rahmadika_putera/.npmrc
+5 silly config load:file:/home/rahmadika_putera/.npm-global/etc/npmrc
+6 verbose title npm
+7 verbose argv
+8 verbose logfile logs-max:10 dir:/home/rahmadika_putera/.npm/_logs/2025-09-08T16_31_51_001Z-
+9 verbose logfile /home/rahmadika_putera/.npm/_logs/2025-09-08T16_31_51_001Z-debug-0.log
+10 verbose cwd /home/rahmadika_putera
+11 verbose os Linux 6.6.97+
+12 verbose node v22.19.0
+13 verbose npm  v11.5.2
+14 verbose exit 1
+15 verbose code 1

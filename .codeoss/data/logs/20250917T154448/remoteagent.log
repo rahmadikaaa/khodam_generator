@@ -1,0 +1,12 @@
+2025-09-17 15:44:48.884 [info] 
+
+
+
+
+2025-09-17 15:44:48.919 [info] Extension host agent started.
+2025-09-17 15:44:52.756 [info] [127.0.0.1][19637a92][ManagementConnection] New connection established.
+2025-09-17 15:44:52.783 [info] [127.0.0.1][01c982fa][ExtensionHostConnection] New connection established.
+2025-09-17 15:44:52.906 [info] ComputeTargetPlatform: linux-x64
+2025-09-17 15:44:53.563 [info] [127.0.0.1][01c982fa][ExtensionHostConnection] <1268> Launched Extension Host Process.
+2025-09-17 15:50:33.857 [info] [127.0.0.1][01c982fa][ExtensionHostConnection] The client has reconnected.
+2025-09-17 15:50:33.919 [info] [127.0.0.1][19637a92][ManagementConnection] The client has reconnected.

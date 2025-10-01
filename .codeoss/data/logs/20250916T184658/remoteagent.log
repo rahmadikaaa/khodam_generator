@@ -1,0 +1,15 @@
+2025-09-16 18:46:58.758 [info] 
+
+
+
+
+2025-09-16 18:46:58.821 [info] Extension host agent started.
+2025-09-16 18:47:01.915 [info] [127.0.0.1][8178b5e5][ManagementConnection] New connection established.
+2025-09-16 18:47:01.918 [info] [127.0.0.1][556517fd][ExtensionHostConnection] New connection established.
+2025-09-16 18:47:01.983 [info] ComputeTargetPlatform: linux-x64
+2025-09-16 18:47:02.553 [info] [127.0.0.1][556517fd][ExtensionHostConnection] <1273> Launched Extension Host Process.
+2025-09-16 18:47:14.427 [error] [File Watcher ('parcel')] Unexpected error: inotify_add_watch on '/home/rahmadika_putera/.cache/cloud-code/CLOUDCODE_UPDATE_CSV_KEY_products.csv' failed: No such file or directory (EUNKNOWN) (path: /home/rahmadika_putera)
+2025-09-16 18:47:14.431 [error] [File Watcher (universal)] inotify_add_watch on '/home/rahmadika_putera/.cache/cloud-code/CLOUDCODE_UPDATE_CSV_KEY_products.csv' failed: No such file or directory
+2025-09-16 18:54:55.181 [info] [127.0.0.1][556517fd][ExtensionHostConnection] The client has reconnected.
+2025-09-16 18:54:55.189 [info] [127.0.0.1][8178b5e5][ManagementConnection] The client has reconnected.
+2025-09-16 19:12:28.203 [info] [127.0.0.1][8178b5e5][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

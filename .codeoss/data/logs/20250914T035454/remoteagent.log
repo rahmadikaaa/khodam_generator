@@ -1,0 +1,29 @@
+2025-09-14 03:54:54.940 [info] 
+
+
+
+
+2025-09-14 03:54:54.966 [info] Extension host agent started.
+2025-09-14 03:55:02.217 [info] [127.0.0.1][c8039908][ManagementConnection] New connection established.
+2025-09-14 03:55:02.233 [info] [127.0.0.1][71a6a5c2][ExtensionHostConnection] New connection established.
+2025-09-14 03:55:02.315 [info] ComputeTargetPlatform: linux-x64
+2025-09-14 03:55:03.769 [info] [127.0.0.1][71a6a5c2][ExtensionHostConnection] <1270> Launched Extension Host Process.
+2025-09-14 04:14:18.757 [info] [127.0.0.1][8611f4f5][ManagementConnection] New connection established.
+2025-09-14 04:14:18.758 [info] [127.0.0.1][9515f591][ExtensionHostConnection] New connection established.
+2025-09-14 04:14:18.763 [info] [127.0.0.1][9515f591][ExtensionHostConnection] <2031> Launched Extension Host Process.
+2025-09-14 04:14:24.017 [warning] RequestStore#acceptReply was called without receiving a matching request 13
+2025-09-14 04:14:24.018 [warning] RequestStore#acceptReply was called without receiving a matching request 14
+2025-09-14 04:14:24.018 [warning] RequestStore#acceptReply was called without receiving a matching request 15
+2025-09-14 04:14:24.018 [warning] RequestStore#acceptReply was called without receiving a matching request 16
+2025-09-14 04:14:24.019 [warning] RequestStore#acceptReply was called without receiving a matching request 17
+2025-09-14 04:14:24.019 [warning] RequestStore#acceptReply was called without receiving a matching request 18
+2025-09-14 04:14:24.019 [warning] RequestStore#acceptReply was called without receiving a matching request 19
+2025-09-14 04:14:24.019 [warning] RequestStore#acceptReply was called without receiving a matching request 20
+2025-09-14 04:14:24.020 [warning] RequestStore#acceptReply was called without receiving a matching request 21
+2025-09-14 04:14:24.020 [warning] RequestStore#acceptReply was called without receiving a matching request 22
+2025-09-14 04:14:24.020 [warning] RequestStore#acceptReply was called without receiving a matching request 23
+2025-09-14 04:14:24.020 [warning] RequestStore#acceptReply was called without receiving a matching request 24
+2025-09-14 04:14:25.344 [info] [127.0.0.1][c8039908][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-09-14 04:14:25.534 [info] [127.0.0.1][71a6a5c2][ExtensionHostConnection] <1270> Extension Host Process exited with code: 0, signal: null.
+2025-09-14 04:16:25.069 [info] [127.0.0.1][8611f4f5][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-09-14 04:16:25.282 [info] [127.0.0.1][9515f591][ExtensionHostConnection] <2031> Extension Host Process exited with code: 0, signal: null.

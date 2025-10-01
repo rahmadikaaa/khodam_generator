@@ -1,0 +1,20 @@
+2025-09-08 18:09:52.479 [info] 
+
+
+
+
+2025-09-08 18:09:52.506 [info] Extension host agent started.
+2025-09-08 18:09:55.670 [info] [127.0.0.1][a730dae7][ExtensionHostConnection] New connection established.
+2025-09-08 18:09:55.672 [info] [127.0.0.1][b0995ac0][ManagementConnection] New connection established.
+2025-09-08 18:09:55.769 [info] ComputeTargetPlatform: linux-x64
+2025-09-08 18:09:56.617 [info] [127.0.0.1][a730dae7][ExtensionHostConnection] <1307> Launched Extension Host Process.
+2025-09-08 18:15:42.166 [info] [127.0.0.1][b0995ac0][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-09-08 18:15:42.302 [info] [127.0.0.1][a730dae7][ExtensionHostConnection] <1307> Extension Host Process exited with code: 0, signal: null.
+2025-09-08 18:15:45.523 [info] [127.0.0.1][70412567][ManagementConnection] New connection established.
+2025-09-08 18:15:45.526 [info] [127.0.0.1][c48932b5][ExtensionHostConnection] New connection established.
+2025-09-08 18:15:45.530 [info] [127.0.0.1][c48932b5][ExtensionHostConnection] <1451> Launched Extension Host Process.
+2025-09-08 18:17:41.631 [info] [127.0.0.1][c48932b5][ExtensionHostConnection] The client has reconnected.
+2025-09-08 18:17:41.710 [info] [127.0.0.1][70412567][ManagementConnection] The client has reconnected.
+2025-09-08 18:20:27.560 [info] [127.0.0.1][c48932b5][ExtensionHostConnection] The client has reconnected.
+2025-09-08 18:20:27.793 [info] [127.0.0.1][70412567][ManagementConnection] The client has reconnected.
+2025-09-08 18:28:22.230 [info] [127.0.0.1][70412567][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

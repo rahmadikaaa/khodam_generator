@@ -1,0 +1,12 @@
+2025-09-17 17:02:26.076 [info] 
+
+
+
+
+2025-09-17 17:02:26.140 [info] Extension host agent started.
+2025-09-17 17:02:36.271 [info] [127.0.0.1][6bcc2f97][ManagementConnection] New connection established.
+2025-09-17 17:02:37.267 [info] [127.0.0.1][2b312461][ExtensionHostConnection] New connection established.
+2025-09-17 17:02:37.353 [info] ComputeTargetPlatform: linux-x64
+2025-09-17 17:02:37.863 [info] [127.0.0.1][2b312461][ExtensionHostConnection] <1025> Launched Extension Host Process.
+2025-09-17 17:05:08.637 [info] [127.0.0.1][6bcc2f97][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-09-17 17:05:09.163 [info] [127.0.0.1][2b312461][ExtensionHostConnection] <1025> Extension Host Process exited with code: 0, signal: null.
